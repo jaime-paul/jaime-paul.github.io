@@ -44,9 +44,11 @@ I chose clear resin for the skin-contact surface because it captures fine detail
 
 ## Gallery
 
-{% include gallery caption="Pliers Gallery" %}
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfb94e2442cd4884f7?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
-[Pliers in motion](https://youtube.com/shorts/6TB6SfcN4T0)
+{% include gallery caption="Prosthetic" %}
+
+
 
 
 
