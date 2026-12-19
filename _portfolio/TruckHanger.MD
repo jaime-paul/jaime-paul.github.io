@@ -5,9 +5,8 @@ header:
   teaser: /assets/img/Aluminum Rendering.png
 gallery:
   - image_path: assets/img/Aluminum Rendering.png
-  - image_path: assets/img/closed pliers.jpg
-  - image_path: assets/img/plier concept.jpg
-
+  - image_path: assets/img/hanger_on.png
+  - image_path: assets/img/hanger_off.png
 
 ---
 
@@ -76,7 +75,7 @@ Jaw Capacity 30mm
 
 ## Gallery
 
-{% include gallery caption="Pliers Gallery" %}
+{% include gallery caption="Truck Hanger Gallery" %}
 
 [Truck Hanger In Action GIF](https://youtu.be/EJ4L16Xy5Gw?si=iFq07p7QpE6kpp0-)
 
