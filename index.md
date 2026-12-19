@@ -14,14 +14,6 @@ feature_row:
     alt: "Syringe Pump"
     title: "Syringe Pump"
     excerpt: "A motor-driven pump that can deliver a range of flow rates"
-- image_path: assets/img/plier_header.jpg
-    alt: "plier header"
-    title: "Print-in-Place Pliers"
-    excerpt: "Needle nose pliers"
-- image_path: assets/img/Aluminum Rendering.png
-    alt: "Generative Design SLS Truck Hanger"
-    title: "Generative Design SLS Truck Hanger"
-    excerpt: "A generative design SLS truck hanger with an integrated motor mount"
 ---
 
 {% include feature_row %}
