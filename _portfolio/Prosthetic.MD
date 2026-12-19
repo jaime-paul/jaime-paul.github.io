@@ -2,11 +2,9 @@
 title: "Top-Down Modeling Prosthetic"
 excerpt: "Ultrasound probe holding prothetic"
 header:
-  teaser: /assets/img/pliers_header.jpg
+  teaser: /assets/img/prosthetic.png
 gallery:
-  - image_path: assets/img/open pliers.jpg
-  - image_path: assets/img/closed pliers.jpg
-  - image_path: assets/img/plier concept.jpg
+  - image_path: assets/img/prosthetic.png
 
 
 ---
