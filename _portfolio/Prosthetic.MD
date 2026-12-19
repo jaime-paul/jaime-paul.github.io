@@ -1,6 +1,6 @@
 ---
-title: "Print-in-Place Pliers"
-excerpt: "3d printed needle nose pliers."
+title: "Top-Down Modeling Prosthetic"
+excerpt: "Ultrasound probe holding prothetic"
 header:
   teaser: /assets/img/pliers_header.jpg
 gallery:
