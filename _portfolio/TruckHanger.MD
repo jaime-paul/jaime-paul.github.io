@@ -2,9 +2,9 @@
 title: "Generative Design SLS Truck Hanger"
 excerpt: "Generative design SLS truck hanger with integrated motor mount."
 header:
-  teaser: /assets/img/pliers_header.jpg
+  teaser: /assets/img/Aluminum Rendering.png
 gallery:
-  - image_path: assets/img/open pliers.jpg
+  - image_path: assets/img/Aluminum Rendering.png
   - image_path: assets/img/closed pliers.jpg
   - image_path: assets/img/plier concept.jpg
 
