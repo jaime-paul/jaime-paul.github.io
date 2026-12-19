@@ -42,10 +42,10 @@ Aluminum and steel produced similar visual results but different functional resu
 
 ## CAD Model
 
-# Aluminum Design
+### Aluminum Design
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfd77ab7a77f9e6f22?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
-# Steel Design
+### Steel Design
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfcf96f337d173f4c4?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 
