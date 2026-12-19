@@ -21,7 +21,7 @@ Porsche also used generative design and PBF to create a 3D-printed housing for a
 
 ## Generative Design Benefits and Constrains 
 
-Generative design can be incredibly useful, but its results depend on how you set it up.  In my SLS Truck design, the software found non-intuitive load paths, merged the hanger and motor mounting into a single part to minimize components, and reduced the mass from 256g to 151g in AlSi10Mg. 
+Generative design can be incredibly useful, but its results depend on how you set it up.  In my SLS Truck design, the software found non-intuitive load paths, merged the hanger and motor mounting into a single part to minimize components, and reduced the mass from 256g to 178g in AlSi10Mg. 
 
 But, as stated above, the algorithm does exactly what it is told and nothing more. When obstacles were incomplete or absent, the software built material onto the bearing seats and filled the motor mounting holes, even though they were registered as preserved geometries. Each correction took significantly more time than with traditional designs because you had to either rerun the software or check for interference and make small manual edits. Additionally, AI-generated designs may produce geometries that look structurally sound but don't meet the precise tolerances or manufacturing requirements needed for production. This becomes particularly challenging with the organic shapes and intricate lattice structures common in generative design.
 
@@ -34,17 +34,20 @@ Applying the correct load cases in your generative design is essential for succe
 
 The forces in my design are all essential to the product's functionality. The most obvious force is the rider’s weight. For this, I assumed the rider’s weight is 90 kg, which is about the weight of the average adult man. I then split this weight between the two hangers and multiplied it by 2.5 to account for bumps and pushing. The hanger also has to hold the motor while it drives the wheel, so I applied the Flipsky 6374’s 8 N·m torque and the belt tension it creates. Finally, it has to survive turning (carving), accelerating, and braking, so I added a sideways carving force, plus traction and braking forces, at the axle. I kept the safety margin at a safety factor of 2 to account for the uncertainty using estimated loads. I also separated the forces into load cases for accelerating, braking, and carving instead of applying everything at once, since a rider never experiences all of these at the same moment. This revealed that braking is the most demanding case for the motor-side arm because belt tension and braking force pull in the same direction. The process could be improved by replacing estimates with real data.
 
-## Process
+## Aluminum vs. Steel
 
-The pliers are made up of three components, two pliers and a spring component. The two pliers are printed using PLA. This creates accurate, rigid, and detailed components that are able to securely pick up various small objects. These two components are joined together through a keyed slip-joint pivot. One plier has an extrusion with a flattened pin on the top. The other plier has a circular cut with two small extrusions on the side, which allow the other plier to slot in and stay on. This allows the two pliers to move around the pivot while still keeping them connected.
+Aluminum and steel produced similar visual results but different functional results. The steel outcome used about 15% less material than the aluminum; however, because steel is nearly three times as dense, it weighed 442 g compared to only 178 g for the aluminum. The steel was much stiffer, deflecting only 0.082 mm versus 0.235 mm, and reached a safety factor of 15 compared to aluminum's 7. However, both safety factors far exceeded the required 2, indicating the solver reached its minimum thickness before the material's strength became the limit. As a result, steel's extra strength could not reduce the part's weight. Compared to the original hanger and solid plate, the AlSi10Mg (aluminum) part weighs about 256 g and is about 30% lighter. For a skateboard truck, AlSi10Mg is the better choice: it is lighter and still strong enough to support the loads and constraints. As a result, I printed the aluminum part using nylon powder to test fit. 
 
-The third component is the spring. This component is made from TPU because of its flexible properties. The component has two dovetails on either end to allow it to slot into the two pliers. The material forms a ninety-degree angle, which allows the spring to flex when the pliers are squeezed and return the pliers to their original position when released.
 
-Throughout the design process, I had to consider the dimensions of the pivot, the clearances between the two pliers, and the dimensions of the spring. The components needed to be close enough together to stay connected while still having enough clearance to move freely after printing. I also had to make sure the spring was flexible enough to allow the pliers to open and close without being too weak.
 
 ## CAD Model
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH90d2dQT28d5b602811c00167e441a890c9?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+# Aluminum Design
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfd77ab7a77f9e6f22?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
+# Steel Design
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfcf96f337d173f4c4?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
 
 ## Print Settings
 
