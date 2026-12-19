@@ -53,8 +53,8 @@ Aluminum and steel produced similar visual results but different functional resu
 | Name of Force | Magnitude | Location Applied | Rationale |
 | --- | --- | --- | --- |
 | Rider Weight | 550 N per axle end (1100 N total) | Both axle ends, as bearing loads directed toward the deck | 90 kg rider split between two trucks, multiplied by a 2.5 dynamic factor to account for bumps and pushing |
-| Motor Torque Reaction | 8000 N·mm (+8000 N·mm accelerating, −8000 N·mm braking) | Motor mounting holes, about the motor shaft axis | Reported torque of the Flipsky 6374 motor; the motor body twists against the mount as it accelerates or brakes the wheel |
-| Turning | 880 N total (440 N per axle end) | Both axle ends, as a remote force at the wheel contact patch, 45 mm below the axle |during turn the wheels push sideways against the road with about half the rider's weight|
+| Motor Torque Reaction | 8000 N·mm (+8000 N·mm accelerating, −8000 N·mm braking) | Motor mounting holes, around the motor shaft axis | Reported torque of the Flipsky 6374 motor; the motor body twists against the mount as it accelerates or brakes the wheel |
+| Turning | 880 N total (440 N per axle end) | Both axle ends, as a remote force at the wheel contact patch, 45 mm below the axle |During turn the wheels push sideways against the road with about half the rider's weight|
 | Traction | 390 N | Motor-side axle end, directed forward | Motor torque (8000 N·mm) × 2.2 pulley ratio ÷ 45 mm wheel radius; the road pushes the wheel forward during acceleration|
 | Regenerative Braking | 390 N | Motor-side axle end, directed backwards | Same calculation as traction with the motor braking; the road pushes the driven wheel backward |
 
