@@ -24,7 +24,7 @@ Generative design can be incredibly useful, but its results depend on how you se
 
 But, as stated above, the algorithm does exactly what it is told and nothing more. When obstacles were incomplete or absent, the software built material onto the bearing seats and filled the motor mounting holes, even though they were registered as preserved geometries. Each correction took significantly more time than with traditional designs because you had to either rerun the software or check for interference and make small manual edits. Additionally, AI-generated designs may produce geometries that look structurally sound but don't meet the precise tolerances or manufacturing requirements needed for production. This becomes particularly challenging with the organic shapes and intricate lattice structures common in generative design.
 
-Because of this, generative design is most useful for low-volume, high-value parts where weight matters most, such as aerospace brackets, motorsport components, and medical implants. It is also valuable early in a project to show where material should go. For a mass-produced skateboard truck, I would use it to guide a cast design rather than print every hanger.
+Because of this, generative design is most useful for low-volume, high-value parts where weight matters most, such as aerospace brackets, motorsport components, and medical implants. 
 
 
 ## Loads and Constraints
