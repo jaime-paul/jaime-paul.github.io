@@ -78,7 +78,7 @@ Jaw Capacity 30mm
 
 {% include gallery caption="Pliers Gallery" %}
 
-[Pliers in motion](https://youtube.com/shorts/6TB6SfcN4T0)
+[Truck Hanger In Action GIF](https://youtu.be/EJ4L16Xy5Gw?si=iFq07p7QpE6kpp0-)
 
 
 
