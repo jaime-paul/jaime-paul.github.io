@@ -18,7 +18,7 @@ Recently, GE Aviation redesigned a turbine center frame with Autodesk and produc
 
 Porsche also used generative design and PBF to create a 3D-printed housing for an electric drive intended for small-series production. Engineers used generative design to integrate several components, including bearings, heat exchangers, and the oil supply system, into a more compact structure. The product was manufactured using laser metal fusion (LMF), a powder bed fusion process in which a laser selectively melts layers of aluminum alloy powder. By integrating multiple functions into a single housing and incorporating lightweight lattice structures, Porsche reduced housing component weight by about 40% while doubling stiffness in highly stressed areas. The integration also eliminated about 40 assembly steps, cutting production time by about 20 minutes. This product demonstrates how generative design and PBF can work together to consolidate components, improve structural performance, and reduce manufacturing complexity. ([Porsche – Electric Drive Housing from a 3D Printer](https://newsroom.porsche.com/en/2020/innovation/porsche-protoype-small-production-electric-drive-housing-3d-printer-23235.html)).
 
-## Generative Design Benefits and Constrains 
+## Generative Design Benefits and Constraints 
 
 Generative design can be incredibly useful, but its results depend on how you set it up.  In my SLS Truck design, the software found non-intuitive load paths, merged the hanger and motor mounting into a single part to minimize components, and reduced the mass from 256g to 178g in AlSi10Mg. 
 
@@ -48,7 +48,7 @@ Aluminum and steel produced similar visual results but different functional resu
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfcf96f337d173f4c4?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 
-## Forces and Rational
+## Forces and Rationale
 
 | Name of Force | Magnitude | Location Applied | Rationale |
 | --- | --- | --- | --- |
